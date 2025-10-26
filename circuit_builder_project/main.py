@@ -1,4 +1,4 @@
-from circuit_builder_project.circuit_builder import CircuitBuilder
+from circuit_builder import CircuitBuilder
 
 if __name__ == "__main__":
     print("=== Построитель электрических цепей ===\n")
@@ -11,4 +11,5 @@ if __name__ == "__main__":
     if circuit_user.parse_circuit_string(user_input):
         circuit_user.draw_circuit()
     else:
+
         print("Ошибка при обработке ввода!")
